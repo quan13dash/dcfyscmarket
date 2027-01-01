@@ -2,6 +2,7 @@ const elements = {
   channelList: document.getElementById('stockList'),
   marketTableBody: document.getElementById('marketTableBody'),
   selectedChannel: document.getElementById('selectedCompany'),
+  loginButton: document.querySelector(".login-button span"),
   selectedSymbol: document.getElementById('selectedSymbol'),
   selectedChange: document.getElementById('selectedChange'),
   selectedPrice: document.getElementById('selectedPrice'),
