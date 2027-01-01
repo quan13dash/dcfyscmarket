@@ -81,7 +81,7 @@
             <button class="chart-tab" type="button" data-interval="history100">Every 100</button>
           </div>
 
-          <svg id="priceChart" viewBox="0 0 760 240" preserveAspectRatio="none"></svg>
+          <div id="priceChart" role="img" aria-label="Selected channel price history"></div>
 
           <div class="activity-row">
             <span class="activity-label">Stock Activity</span>
@@ -95,15 +95,15 @@
           <div class="mini-charts">
             <div class="mini-chart-box">
               <span class="mini-chart-label">10-tick</span>
-              <svg id="miniChart10" viewBox="0 0 760 240" preserveAspectRatio="none"></svg>
+              <div id="miniChart10" class="mini-chart" role="img" aria-label="10-tick price history"></div>
             </div>
             <div class="mini-chart-box">
               <span class="mini-chart-label">50-tick</span>
-              <svg id="miniChart50" viewBox="0 0 760 240" preserveAspectRatio="none"></svg>
+              <div id="miniChart50" class="mini-chart" role="img" aria-label="50-tick price history"></div>
             </div>
             <div class="mini-chart-box">
               <span class="mini-chart-label">100-tick</span>
-              <svg id="miniChart100" viewBox="0 0 760 240" preserveAspectRatio="none"></svg>
+              <div id="miniChart100" class="mini-chart" role="img" aria-label="100-tick price history"></div>
             </div>
           </div>
 
@@ -238,7 +238,7 @@
 
       initializeDiscordSession();
     </script>
-
+    <script src="https://cdn.jsdelivr.net/npm/echarts@6/dist/echarts.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
